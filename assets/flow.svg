@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="508" viewBox="0 0 1200 508" role="img" aria-labelledby="heading info">
+<title id="heading">Research Helm · 拿来吧你</title>
+<desc id="info">主控澄清目标后多源取证，反向审查，有缺口就补查。用户选择后再实施与复测，保留决策供下一轮使用。</desc>
+<defs>
+<linearGradient id="navy" x2="1" y2=".6"><stop stop-color="#081629"/><stop offset="1" stop-color="#0b2548"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#2a74dd" stop-opacity=".42"/><stop offset="1" stop-color="#1851ac" stop-opacity="0"/></radialGradient>
+<pattern id="grid" patternUnits="userSpaceOnUse" width="24" height="24"><circle cx="2" cy="2" r="1" fill="#9fcfff" opacity=".14"/></pattern>
+</defs>
+<rect width="1200" height="508" rx="26" fill="url(#navy)"/>
+<ellipse cx="1000" cy="160" rx="380" ry="250" fill="url(#light)"/>
+<rect width="1200" height="508" rx="26" fill="url(#grid)"/>
+<g transform="translate(1012 134)" fill="none" stroke="#90caff">
+<circle r="110" opacity=".14"/><circle r="91" opacity=".5"/><circle r="68" opacity=".3" stroke-dasharray="2 6"/>
+<path d="M0 -88 V-76" transform="rotate(0)" opacity="0.85"/>
+<path d="M0 -88 V-84" transform="rotate(6)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(12)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(18)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(24)" opacity="0.44"/>
+<path d="M0 -88 V-76" transform="rotate(30)" opacity="0.85"/>
+<path d="M0 -88 V-84" transform="rotate(36)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(42)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(48)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(54)" opacity="0.44"/>
+<path d="M0 -88 V-76" transform="rotate(60)" opacity="0.85"/>
+<path d="M0 -88 V-84" transform="rotate(66)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(72)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(78)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(84)" opacity="0.44"/>
+<path d="M0 -88 V-76" transform="rotate(90)" opacity="0.85"/>
+<path d="M0 -88 V-84" transform="rotate(96)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(102)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(108)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(114)" opacity="0.44"/>
+<path d="M0 -88 V-76" transform="rotate(120)" opacity="0.85"/>
+<path d="M0 -88 V-84" transform="rotate(126)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(132)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(138)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(144)" opacity="0.44"/>
+<path d="M0 -88 V-76" transform="rotate(150)" opacity="0.85"/>
+<path d="M0 -88 V-84" transform="rotate(156)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(162)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(168)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(174)" opacity="0.44"/>
+<path d="M0 -88 V-76" transform="rotate(180)" opacity="0.85"/>
+<path d="M0 -88 V-84" transform="rotate(186)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(192)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(198)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(204)" opacity="0.44"/>
+<path d="M0 -88 V-76" transform="rotate(210)" opacity="0.85"/>
+<path d="M0 -88 V-84" transform="rotate(216)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(222)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(228)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(234)" opacity="0.44"/>
+<path d="M0 -88 V-76" transform="rotate(240)" opacity="0.85"/>
+<path d="M0 -88 V-84" transform="rotate(246)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(252)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(258)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(264)" opacity="0.44"/>
+<path d="M0 -88 V-76" transform="rotate(270)" opacity="0.85"/>
+<path d="M0 -88 V-84" transform="rotate(276)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(282)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(288)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(294)" opacity="0.44"/>
+<path d="M0 -88 V-76" transform="rotate(300)" opacity="0.85"/>
+<path d="M0 -88 V-84" transform="rotate(306)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(312)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(318)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(324)" opacity="0.44"/>
+<path d="M0 -88 V-76" transform="rotate(330)" opacity="0.85"/>
+<path d="M0 -88 V-84" transform="rotate(336)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(342)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(348)" opacity="0.44"/>
+<path d="M0 -88 V-84" transform="rotate(354)" opacity="0.44"/>
+
+<path d="M-111 0 H111 M0 -111 V111" opacity=".28"/>
+<g transform="rotate(37)" stroke="none">
+<path d="M0 -76 L17 0 L0 76 L-17 0Z" fill="#517ed4"/>
+<path d="M0 -76 V76 L-17 0Z" fill="#afd2ff"/>
+<path d="M0 -76 L17 0 H-17Z" fill="#53efcd"/>
+<path d="M0 -76 V0 H-17Z" fill="#b9ffeb"/>
+</g>
+<circle r="7" stroke-width="3" fill="#0c2644" stroke="#eefaff"/>
+</g>
+<g font-family="Inter, Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#f3f8ff">
+<text x="64" y="65" font-size="18" font-weight="bold" letter-spacing="3.2" fill="#79e6d5">AGENT SKILL   /   V3.0.0</text>
+<text x="60" y="155" font-size="80" font-weight="bold" letter-spacing="-2.5">Research Helm</text>
+<text x="682" y="151" font-size="38" font-weight="bold" fill="#8ef0dd">拿来吧你</text>
+<text x="64" y="215" font-size="27" fill="#d0e4ff">把别人的好方法，变成自己项目里能验证的改进。</text>
+<path d="M64 265H1136" stroke="#6086b0" stroke-opacity=".42"/>
+<path d="M134 315H274l-9 -5m9 5l-9 5" stroke="#759aca" fill="none" stroke-width="2"/>
+<text x="74" y="322" font-size="22" font-weight="bold" fill="#87c5ff">01</text><text x="74" y="371" font-size="29" font-weight="bold" fill="#f5faff">主控定向</text><text x="74" y="407" font-size="20" fill="#bfd5ef">缺关键条件才问</text>
+<path d="M360 315H500l-9 -5m9 5l-9 5" stroke="#759aca" fill="none" stroke-width="2"/>
+<text x="300" y="322" font-size="22" font-weight="bold" fill="#87c5ff">02</text><text x="300" y="371" font-size="29" font-weight="bold" fill="#f5faff">多源取证</text><text x="300" y="407" font-size="20" fill="#bfd5ef">追原文与评论</text>
+<path d="M586 315H726l-9 -5m9 5l-9 5" stroke="#759aca" fill="none" stroke-width="2"/>
+<text x="526" y="322" font-size="22" font-weight="bold" fill="#87c5ff">03</text><text x="526" y="371" font-size="29" font-weight="bold" fill="#f5faff">反向审查</text><text x="526" y="407" font-size="20" fill="#bfd5ef">找反例与替代</text>
+<path d="M812 315H952l-9 -5m9 5l-9 5" stroke="#759aca" fill="none" stroke-width="2"/>
+<text x="752" y="322" font-size="22" font-weight="bold" fill="#75f2d5">04</text><text x="752" y="371" font-size="29" font-weight="bold" fill="#75f2d5">用户拍板</text><text x="752" y="407" font-size="20" fill="#bfd5ef">按编号选范围</text>
+<text x="978" y="322" font-size="22" font-weight="bold" fill="#87c5ff">05</text><text x="978" y="371" font-size="29" font-weight="bold" fill="#f5faff">实施复测</text><text x="978" y="407" font-size="20" fill="#bfd5ef">验证与回退</text>
+
+<path d="M585 427V442Q585 455 572 455H369Q356 455 356 442V427l-5 8m5-8 5 8" fill="none" stroke="#8ac4fa" stroke-width="2"/>
+<text x="470" y="485" font-size="17" text-anchor="middle" fill="#a5cefb">证据不足，返回补查</text>
+</g></svg>
